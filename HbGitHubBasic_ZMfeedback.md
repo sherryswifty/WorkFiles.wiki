@@ -28,7 +28,9 @@
 ## 下面我看到了「第一级：存活」
 
 在仓库中创建文件部分
+
 1、创建了一个文件，例如zhangmeng.md之后，可以对文件名进行修改吗？
+
 2、为什么我创建完了之后，中间位置的说明信息，和闪闪给我创建的不一样呢？
 「见图1」
 
@@ -38,5 +40,19 @@
 
 现在我还是比较想知道web版与电脑版的关系。看过新手教程之后，我感觉还是搞不清楚电脑版的界面以及里面都有什么东西。我现在对GitHub电脑版，是把他理解为「百度云」这样的软件，认为在线能看到的信息（比如仓库和各种文件），在电脑版理应看到一样的。但似乎不是这样……
 
+***
+## 第二次教程反馈
+
+### 对[简明练级攻略](https://github.com/OpenMindClub/Share/wiki/HbGitHub)、[第一级](https://github.com/OpenMindClub/Share/wiki/HbGitHubBasic)和[第二级](https://github.com/OpenMindClub/Share/wiki/HbGitHubInt)的问题
+
+1. 网页版如何给repository的文件夹重命名？里面已经有好几个md文档的情况下
+我把自己仓库同步到本地，然后在Finder中修改了文件名，尝试提交了commit，网页似乎没有任何改动……
+
+2. 在本地GitHub如何更改账户？我发现好像登录的不是我自己的sherryswifty，但在顶部菜单栏没找到……
+
+3. clone到本地，以及更新对文件的操作和commits到云端，是不是肥肠慢？
+
+
 ## CHANGELOG
+180428张萌更新
 180425张萌创建
